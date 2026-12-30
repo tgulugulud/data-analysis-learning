@@ -13,12 +13,22 @@
 | 三、护城河 | 第 11–18 周 | A/B 测试、因果思维、异动排查、指标体系 |
 | 四、项目与求职 | 第 19–24 周 | 2–3 个完整项目、简历与面试准备 |
 
+## 现在就能用的
+
+- [SQL 练习怎么跑](sql/00-how-to-practice.md)：不用装数据库，25 分钟完成第一次练习并自检
+- [模拟订单数据](data/README.md)：600 行订单，附校验值和故意留的口径陷阱
+- [抖音电商指标口径字典](docs/metrics-dictionary.md)：每个指标的分母是谁、最容易在哪被做手脚
+- [A/B 测试样本量计算器](python/ab_test_sample_size.py)：`python3 python/ab_test_sample_size.py --baseline 0.03 --relative-mde 0.10`
+- 判断力案例：[01 辛普森悖论](cases/01-simpson-paradox.md)（已复盘）、[02 幸存者偏差](cases/02-survivorship-bias.md)（未作答，先写判断再看拆解）
+
 ## 仓库结构（逐步填充）
 
 - `sql/`：SQL 练习与面试题手写记录
 - `python/`：pandas 练习与数据清洗脚本
 - `cases/`：判断力案例复盘（先写自己的判断，再对比结论）
 - `projects/`：完整项目，每个项目写清业务问题、方法、结论与风险
+- `data/`：练习用模拟数据与口径说明
+- `docs/`：指标字典等参考资料
 
 ## 判断力三问
 

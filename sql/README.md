@@ -2,6 +2,10 @@
 
 目标：学到能看懂、能验证 AI 写的查询，常见面试题能独立手写。不背语法大全。
 
+第一次练习先看 [00-how-to-practice.md](00-how-to-practice.md)：
+用 `data/orders_sample.csv` 模拟数据和 `run_query.py` 脚本，
+不用装数据库就能跑查询并对校验值。
+
 ## 进度
 
 - [ ] 01 查询、筛选、分组聚合（SELECT / WHERE / GROUP BY / HAVING / ORDER BY / LIMIT）
