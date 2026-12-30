@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 data/orders_sample.csv 载入内存 SQLite，运行一条 SQL 并打印结果。
+"""把 data/ 下的模拟订单和用户数据载入内存 SQLite，运行一条 SQL 并打印结果。
 
 用法（在仓库根目录执行）：
     python3 sql/run_query.py "SELECT category, COUNT(*) AS n FROM orders WHERE status='已支付' GROUP BY category ORDER BY n DESC;"
@@ -13,7 +13,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
-CSV_PATH = Path(__file__).resolve().parent.parent / "data" / "orders_sample.csv"
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
 def load_orders(conn: sqlite3.Connection) -> int:
@@ -30,12 +30,30 @@ def load_orders(conn: sqlite3.Connection) -> int:
         )
         """
     )
-    with CSV_PATH.open(encoding="utf-8", newline="") as f:
+    with (DATA_DIR / "orders_sample.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
     conn.executemany(
         "INSERT INTO orders VALUES (:order_id, :user_id, :category, :channel,"
         " :amount, :status, :order_date)",
         rows,
+    )
+    conn.execute(
+        """
+        CREATE TABLE users (
+            user_id       TEXT,
+            city          TEXT,
+            age_group     TEXT,
+            member_level  TEXT,
+            register_date TEXT
+        )
+        """
+    )
+    with (DATA_DIR / "users_sample.csv").open(encoding="utf-8", newline="") as f:
+        users = list(csv.DictReader(f))
+    conn.executemany(
+        "INSERT INTO users VALUES (:user_id, :city, :age_group,"
+        " :member_level, :register_date)",
+        users,
     )
     return len(rows)
 

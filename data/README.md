@@ -15,6 +15,12 @@
 | status | 订单状态 | 已支付 / 已退款 |
 | order_date | 下单日期 | 2026-12-01 至 2026-12-30 |
 
+## users_sample.csv
+
+420 行模拟用户，与 orders.user_id 一一对应（JOIN 练习用）：
+user_id、city（城市）、age_group（年龄段）、member_level（会员等级）、
+register_date（注册日期）。600 单全部能匹配到用户。
+
 ## 已知校验值（写查询时对答案用）
 
 - 总订单 600 单，其中已支付 521 单、已退款 79 单

@@ -19,6 +19,9 @@
 - [模拟订单数据](data/README.md)：600 行订单，附校验值和故意留的口径陷阱
 - [抖音电商指标口径字典](docs/metrics-dictionary.md)：每个指标的分母是谁、最容易在哪被做手脚
 - [A/B 测试样本量计算器](python/ab_test_sample_size.py)：`python3 python/ab_test_sample_size.py --baseline 0.03 --relative-mde 0.10`
+- [SQL 面试题 12 道](interview/sql-interview-questions.md)：基于本仓库数据，答案折叠，先手写再对比
+- [异动排查手册](docs/anomaly-investigation.md)：GMV 跌了怎么查，面试经典题的答题顺序
+- [项目 01 类目与渠道经营分析](projects/01-category-channel-analysis/README.md)：完整项目脚手架，含面试讲法
 - 判断力案例：[01 辛普森悖论](cases/01-simpson-paradox.md)（已复盘）、[02 幸存者偏差](cases/02-survivorship-bias.md)（未作答，先写判断再看拆解）
 
 ## 仓库结构（逐步填充）
@@ -28,7 +31,8 @@
 - `cases/`：判断力案例复盘（先写自己的判断，再对比结论）
 - `projects/`：完整项目，每个项目写清业务问题、方法、结论与风险
 - `data/`：练习用模拟数据与口径说明
-- `docs/`：指标字典等参考资料
+- `docs/`：指标字典、异动排查手册等参考资料
+- `interview/`：SQL 面试题与验收标准
 
 ## 判断力三问
 
