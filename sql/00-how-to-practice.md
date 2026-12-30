@@ -1,6 +1,21 @@
 # SQL 练习怎么跑（第一次，约 25 分钟）
 
-不用装数据库。仓库根目录下有一份模拟数据 `data/orders_sample.csv`
+不用装数据库。两种跑法，选一种即可：
+
+## 跑法 A：在线网站（电脑上写，零安装）
+
+1. 打开 DB Fiddle（db-fiddle.com），数据库选 SQLite；
+   或者打开 SQLite Online（sqliteonline.com）。
+2. 把 `sql/00-setup-orders.sql` 整份文件的内容粘贴到 Schema/编辑区，运行一次。
+   这会建好 orders 表并灌入 600 行模拟订单，和 `data/orders_sample.csv` 完全一致。
+3. 先跑 `SELECT COUNT(*) AS total FROM orders;`，结果为 600 说明建表成功。
+4. 之后在 Query 区写练习查询，逐条运行验证。
+   注意：在线网站刷新页面后表会消失，重新粘贴建表脚本即可；
+   模拟数据可以随便粘，真实业务数据不要粘到在线网站。
+
+## 跑法 B：本地脚本
+
+仓库根目录下有一份模拟数据 `data/orders_sample.csv`
 和一个运行脚本 `sql/run_query.py`（只用 Python 标准库）。
 
 ## 第 0 步：确认环境（2 分钟）
