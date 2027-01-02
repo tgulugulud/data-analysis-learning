@@ -53,5 +53,5 @@ ORDER BY order_count DESC;
 -- 1. 字段名多打一个 s：orders.users_id 是错的，正确是 orders.user_id。
 -- 2. COUNT (*) 函数名和括号之间有空格，MySQL 报错；写成 COUNT(*)。
 -- 3. SELECT 里漏写 AS total_amount，ORDER BY 就找不到这个别名。
--- 4. DB Fiddle 关机/刷新后表会清零，要重新粘贴 sql/00-setup-orders.sql 建表。
+-- 4. 在 DBeaver 里先确认连接的是练习库，再跑查询；表不在时整份运行 sql/00-setup-orders.sql 建表。
 -- 5. 结果区不显示总行数时，用 SELECT COUNT(*) 单独验算行数。

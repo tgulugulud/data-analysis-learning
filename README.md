@@ -15,7 +15,7 @@
 
 ## 现在就能用的
 
-- [SQL 练习怎么跑](sql/00-how-to-practice.md)：不用装数据库，25 分钟完成第一次练习并自检
+- [SQL 练习怎么跑](sql/00-how-to-practice.md)：用 DBeaver 连接练习库，完成练习并自检
 - [模拟订单数据](data/README.md)：600 行订单，附校验值和故意留的口径陷阱
 - [抖音电商指标口径字典](docs/metrics-dictionary.md)：每个指标的分母是谁、最容易在哪被做手脚
 - [A/B 测试样本量计算器](python/ab_test_sample_size.py)：`python3 python/ab_test_sample_size.py --baseline 0.03 --relative-mde 0.10`

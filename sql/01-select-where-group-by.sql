@@ -1,5 +1,5 @@
 -- 练习 01：查询、筛选、分组聚合
--- 完成于 2026-12-31 凌晨，陪练完成（零基础起步，逐题敲代码并在 DB Fiddle 验证）
+-- 完成于 2026-12-31 凌晨，陪练完成（零基础起步，逐题敲代码并在 DBeaver 中验证）
 -- 练习表 orders：每行一笔订单
 -- 字段：order_id, user_id, category（类目）, channel（渠道）, amount（金额）, status（已支付/已退款）, order_date
 -- 数据：data/orders_sample.csv，共 600 单，已支付 521 单
